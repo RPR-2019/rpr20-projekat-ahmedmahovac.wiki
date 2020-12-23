@@ -1,5 +1,5 @@
 1. Da li korisnik treba imati mogucnost registracije u sistem, kao i prijave na vec registrovani racun?
-2. Koji su podaci potrebni za jedinstvenu identifikaciju unutar sistema prilikom registracije?
+2. Koji su podaci potrebni za jedinstvenu identifikaciju unutar sistema prilikom registracije? Navedite i potencijalne opcionalne podatke za koje biste mozda zeljeli da ih korisnik unese te ih detaljno opisite.
 3. Koji su kriteriji validacije takvih podataka (ukljucujuci i situacije kada se unese neki podatak za koji je definisano da mora bit jedinstven unutar sistema, ako je nesto takvo definisano) i sta ocekujete da se tada desi? Ukljucite i situaciju kada se neka od polja ostave praznim.
 4. Koji su kriteriji za sadrzaj lozinke ? Sta ocekujete da se desi ako oni nisu zadovoljeni ?
 5. Zelite li validirati podatke tek nakon potvrde unosa forma ili istovremeno dok korisnik unosi podatke?
@@ -16,12 +16,9 @@
 15. Na koji nacin biste omogucili "uvid" u ovako stvoreni zapisnik aktivnosti i relevantnih informacija, tacnije neki vid izvjestaja? Sta korisniku tada treba biti prikazano? Sve ovo je pod pretpostavkom da nesto takvo uopste zelite. Mozete izraziti zelju za vise razlicitih vidova izvjestaja te detaljno opisati svaki od njih.
 16. Posto smo se vec prethodno dotakli glavnog menija, koje opcije zelite da sadrzi glavni meni, a koje svaka od odabranih stavki pojedinacno? Sta biste voljeli da se prikazuje na glavnom i pocetnom prozoru, pored glavnog menija?
 17. S obzirom da ovakva aplikacija moze biti strana korisnicima koji se prvi put susrecu sa ovom tematikom, pogodan bi bio i odredjeni vid pomoci korisniku. Na koji nacin zelite, ako uopste zelite, da pruzite pomoc korisniku?  
-
 18. Zelite li da korisnik ima mogucnost podesavanja izgleda aplikacije (boje pozadine i sl) i na koji nacin zelite da mu to bude omoguceno?
 Koje jos opcije zelite da korisniku budu podesive, a ne ticu se same funkcionalnosti aplikacije?
-
  19. Na koji nacin omogucavate odjavu korisnika i sta zelite da se nakon toga prikaze? Na koji nacin zelite da korisniku bude omogucen izlaz iz aplikacije?
-
 20. Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? Mozete naveste i neke mogucnosti koje zelite da aplikacija nudi a ne ticu se direktno ove tematike. 
 
 

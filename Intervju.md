@@ -22,6 +22,6 @@ Koje jos opcije zelite da korisniku budu podesive, a ne ticu se same funkcionaln
 
  19. Na koji nacin omogucavate odjavu korisnika i sta zelite da se nakon toga prikaze? Na koji nacin zelite da korisniku bude omogucen izlaz iz aplikacije?
 
-20. Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? 
+20. Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? Mozete naveste i neke mogucnosti koje zelite da aplikacija nudi a ne ticu se direktno ove tematike. 
 
 

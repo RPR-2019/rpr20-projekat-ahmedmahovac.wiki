@@ -1,3 +1,5 @@
+tema: "Aplikacija za pracenje fitness napretka"
+
 1. Da li korisnik treba imati mogucnost registracije u sistem, kao i prijave na vec registrovani racun?
 2. Koji su podaci potrebni za jedinstvenu identifikaciju unutar sistema prilikom registracije? Navedite i potencijalne opcionalne podatke za koje biste mozda zeljeli da ih korisnik unese te ih detaljno opisite.
 3. Koji su kriteriji validacije takvih podataka (ukljucujuci i situacije kada se unese neki podatak za koji je definisano da mora bit jedinstven unutar sistema, ako je nesto takvo definisano) i sta ocekujete da se tada desi? Ukljucite i situaciju kada se neka od polja ostave praznim.

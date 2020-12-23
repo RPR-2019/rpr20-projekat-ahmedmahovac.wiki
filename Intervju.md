@@ -19,6 +19,6 @@
 18. Zelite li da korisnik ima mogucnost podesavanja izgleda aplikacije (boje pozadine i sl) i na koji nacin zelite da mu to bude omoguceno?
 Koje jos opcije zelite da korisniku budu podesive, a ne ticu se same funkcionalnosti aplikacije?
  19. Na koji nacin omogucavate odjavu korisnika i sta zelite da se nakon toga prikaze? Na koji nacin zelite da korisniku bude omogucen izlaz iz aplikacije?
-20. Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? Mozete naveste i neke mogucnosti koje zelite da aplikacija nudi a ne ticu se direktno ove tematike. 
+20. Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? Mozete navesti i neke mogucnosti koje zelite da aplikacija nudi a ne ticu se direktno ove tematike. 
 
 

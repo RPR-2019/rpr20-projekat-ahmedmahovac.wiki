@@ -29,3 +29,7 @@ S obzirom da ovakva aplikacija moze biti strana korisnicima koji se prvi put sus
 
 Zelite li da korisnik ima mogucnost podesavanja izgleda aplikacije (boje pozadine i sl) i na koji nacin zelite da mu to bude omoguceno?
 Koje jos opcije zelite da korisniku budu podesive, a ne ticu se same funkcionalnosti aplikacije?
+
+Postoji li neko podrucje kojeg se do sada nismo dotakli, a spada u ono sto zelite da aplikacija nudi? 
+
+
